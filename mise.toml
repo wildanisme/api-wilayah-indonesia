@@ -1,0 +1,9 @@
+[tools]
+ruby = "4.0.1"
+
+[env]
+GEM_HOME = ".gem"
+GEM_PATH = ".gem"
+BUNDLE_PATH = "vendor/bundle"
+BUNDLE_BIN = "vendor/bundle/bin"
+RUBYGEMS_NO_PLUGINS = "1"
